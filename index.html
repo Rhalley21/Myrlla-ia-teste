@@ -263,6 +263,10 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
         <a class="btn btn-gold" href="#agendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Agendar horário</a>
         <a class="btn btn-ghost" href="#valores">Ver valores</a>
       </div>
+      <div class="trust reveal d3">
+        <div><b data-count="358">0</b><small>trabalhos publicados</small></div>
+        <div><b data-count="2587">0</b><small>seguidores no Instagram</small></div>
+      </div>
     </div>
     <div class="portrait reveal d1">
       <div class="arch" id="arch"><img src="assets/img/myrlla.jpg" alt="Myrlla Lara, nail designer e fundadora do studio"></div>
@@ -306,8 +310,8 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
     </div>
     <div class="svc-grid">
       <article class="card reveal"><img src="assets/img/n-cosmic.jpg" alt="Unhas azuis com efeito magnético e desenho dourado"><div class="glare"></div><div class="body"><h3>Nail design</h3><p>Alongamento em gel, esmaltação em gel, francesinha, efeito magnético e nail art.</p><a class="more" href="#valores">Ver valores →</a></div></article>
-      <article class="card art reveal d1"><div class="orb"></div><div class="glyph">Make</div><div class="glare"></div><div class="body"><h3>Maquiagem</h3><p>Make para festas, eventos e ocasiões especiais, valorizando a sua beleza natural.</p><a class="more" href="#valores">Ver valores →</a></div></article>
-      <article class="card art reveal d2"><div class="orb"></div><div class="glyph">Brows</div><div class="glare"></div><div class="body"><h3>Sobrancelhas</h3><p>Design personalizado que harmoniza o rosto e realça o olhar.</p><a class="more" href="#valores">Ver valores →</a></div></article>
+      <article class="card reveal d1"><img src="assets/img/make-2.jpg" alt="Maquiagem com sombra cobre e pele iluminada"><div class="glare"></div><div class="body"><h3>Maquiagem</h3><p>Make para festas, eventos e ocasiões especiais, valorizando a sua beleza natural.</p><a class="more" href="#valores">Ver valores →</a></div></article>
+      <article class="card reveal d2"><img src="assets/img/brows-2.jpg" alt="Design de sobrancelha com fios alinhados"><div class="glare"></div><div class="body"><h3>Sobrancelhas</h3><p>Design personalizado que harmoniza o rosto e realça o olhar.</p><a class="more" href="#valores">Ver valores →</a></div></article>
     </div>
   </div>
 </section>
@@ -414,11 +418,26 @@ document.querySelectorAll('.card').forEach(c=>{
 });
 
 const photos=[
- ['assets/img/n-dourado.jpg','Francesinha com foil dourado'],['assets/img/n-cosmic.jpg','Azul magnético com nail art dourada'],['assets/img/n-francesinha.jpg','Francesinha nude com corações'],
- ['assets/img/n-stiletto.jpg','Stiletto vermelho com efeito perolado'],['assets/img/n-brasil.jpg','Nail art Brasil'],['assets/img/n-black.jpg','Preto clássico com detalhe em glitter'],
- ['assets/img/n-floral.jpg','Vermelho com flores e strass'],['assets/img/n-chrome.jpg','Stiletto nude com cromado dourado'],['assets/img/n-azul.jpg','Baby boomer azul com glitter'],
- ['assets/img/n-rubi.jpg','Rubi com sol dourado'],['assets/img/n-terracota.jpg','Terracota com cromado e marmorizado'],['assets/img/n-rose.jpg','Rosé clássico'],['assets/img/n-swirl.jpg','Nude com glitter e linhas']
-];
+      ['assets/img/n-dourado.jpg','Francesinha com foil dourado'],
+      ['assets/img/n-cosmic.jpg','Azul magnético com nail art dourada'],
+      ['assets/img/make-1.jpg','Maquiagem com glitter e delineado azul'],
+      ['assets/img/n-francesinha.jpg','Francesinha nude com corações'],
+      ['assets/img/n-stiletto.jpg','Stiletto vermelho com efeito perolado'],
+      ['assets/img/brows-1.jpg','Design de sobrancelha'],
+      ['assets/img/n-brasil.jpg','Nail art Brasil'],
+      ['assets/img/n-black.jpg','Preto clássico com detalhe em glitter'],
+      ['assets/img/make-3.jpg','Maquiagem esfumada com batom vermelho'],
+      ['assets/img/n-floral.jpg','Vermelho com flores e strass'],
+      ['assets/img/n-chrome.jpg','Stiletto nude com cromado dourado'],
+      ['assets/img/brows-3.jpg','Sobrancelhas naturais e alinhadas'],
+      ['assets/img/n-azul.jpg','Baby boomer azul com glitter'],
+      ['assets/img/n-rubi.jpg','Rubi com sol dourado'],
+      ['assets/img/make-4.jpg','Maquiagem com iluminador e batom vinho'],
+      ['assets/img/n-terracota.jpg','Terracota com cromado e marmorizado'],
+      ['assets/img/n-rose.jpg','Rosé clássico'],
+      ['assets/img/brows-2.jpg','Sobrancelha fio a fio'],
+      ['assets/img/n-swirl.jpg','Nude com glitter e linhas']
+    ];
 const ring=document.getElementById('ring'),stage=document.getElementById('stage'),N=photos.length;
 let W,R;function layout(){W=Math.min(240,Math.max(150,innerWidth*.2));R=Math.round((W/2)/Math.tan(Math.PI/N))+40;
   ring.style.setProperty('--w',W+'px');[...ring.children].forEach((f,i)=>f.style.transform=`rotateY(${i*360/N}deg) translateZ(${R}px)`);}
