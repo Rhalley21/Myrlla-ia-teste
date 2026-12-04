@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Myrlla Lara Beauty Studio | Nail Designer em Valença do Piauí</title>
-<meta name="description" content="Myrlla Lara Beauty Studio — nail design, maquiagem e design de sobrancelhas em Valença do Piauí - PI. Agende pelo WhatsApp.">
+<meta name="description" content="Sua beleza, nossa inspiração. Myrlla Lara Beauty Studio — nail design, maquiagem e design de sobrancelhas em Valença do Piauí - PI. Agende pelo WhatsApp.">
 <meta name="theme-color" content="#0c0745">
 <link rel="icon" href="assets/img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,8 +61,9 @@ nav .btn{padding:11px 22px}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);padding:8px 16px;border:1px solid var(--line);border-radius:100px;background:rgba(230,194,91,.06)}
 .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,6.2vw,88px);line-height:1.02;letter-spacing:-.01em;margin:26px 0 22px}
-.hero h1 em{font-family:var(--script);font-style:normal;font-weight:400;color:var(--gold);font-size:1.12em;line-height:.8;text-shadow:0 0 40px rgba(230,194,91,.3)}
-.hero p.sub{font-size:18px;color:var(--mist);max-width:500px;margin-bottom:36px}
+.hero h1 em{display:block;font-family:var(--script);font-style:normal;font-weight:400;color:var(--gold);font-size:1.12em;line-height:1.1;text-shadow:0 0 40px rgba(230,194,91,.3)}
+.hero p.sub{font-size:18px;color:var(--mist);max-width:520px;margin-bottom:14px}
+.hero .tagline{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold-2);margin-bottom:36px}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
 .trust{display:flex;gap:36px;margin-top:48px;padding-top:30px;border-top:1px solid rgba(230,194,91,.16);max-width:500px}
 .trust b{display:block;font-family:var(--serif);font-weight:400;font-size:38px;line-height:1;color:var(--gold-2)}
@@ -109,14 +110,14 @@ h2 em{font-style:italic;color:var(--gold-2)}
 
 #servicos{background:var(--ink)}
 .svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;perspective:1400px}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;perspective:1400px}
 .card{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:3/4.1;transform-style:preserve-3d;transition:transform .25s ease-out;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);background:var(--navy-deep);will-change:transform}
 .card img{position:absolute;inset:-6%;width:112%;height:112%;max-width:none;object-fit:cover;transition:transform .25s ease-out}
 .card::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,4,42,0) 35%,rgba(6,4,42,.94))}
 .card .glare{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,236,180,.28),transparent 45%);opacity:0;transition:opacity .4s}
 .card:hover .glare{opacity:1}
-.card .body{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:30px 28px;transform:translateZ(60px)}
-.card h3{font-family:var(--serif);font-weight:500;font-size:32px;line-height:1.05;margin-bottom:10px}
+.card .body{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:26px 22px;transform:translateZ(60px)}
+.card h3{font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.05;margin-bottom:10px}
 .card p{font-size:15px;color:var(--mist);margin-bottom:18px}
 .card .more{font-size:14px;font-weight:500;color:var(--gold-2);display:inline-flex;gap:8px;align-items:center;transition:gap .3s}
 .card .more:hover{gap:14px}
@@ -165,7 +166,9 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
 
 /* prices */
 #valores{background:linear-gradient(180deg,var(--ink),var(--navy-deep) 50%,var(--ink))}
-.tabs{display:inline-flex;gap:6px;padding:6px;border-radius:100px;border:1px solid var(--line);background:rgba(10,6,64,.6);margin:10px 0 40px;flex-wrap:wrap;justify-content:center}
+.tabs{display:inline-flex;gap:6px;padding:6px;border-radius:100px;border:1px solid var(--line);background:rgba(10,6,64,.6);margin:10px 0 40px;flex-wrap:nowrap;max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none}
 .tabs button{border:0;background:transparent;color:var(--mist);font:500 14px var(--sans);padding:11px 24px;border-radius:100px;cursor:pointer;transition:.3s}
 .tabs button.on{background:linear-gradient(135deg,var(--gold-2),var(--gold) 45%,var(--gold-3));color:var(--ink)}
 .price-wrap{perspective:1600px}
@@ -192,8 +195,8 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
 .steps li::before{content:counter(s);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:22px;color:var(--gold);border:1px solid var(--line);background:rgba(230,194,91,.07)}
 .steps b{display:block;font-family:var(--serif);font-weight:500;font-size:22px}
 .steps span{font-size:15px;color:var(--mist)}
-.book-card{border-radius:28px;overflow:hidden;background:var(--cream);box-shadow:0 0 0 1px var(--gold),0 0 0 10px rgba(6,4,42,.5),0 0 0 11px var(--line),0 50px 100px -30px rgba(0,0,0,.9)}
-.book-card iframe{display:block;width:100%;height:720px;border:0;background:#fff}
+.book-card{scroll-margin-top:90px;border-radius:28px;overflow:hidden;background:var(--cream);box-shadow:0 0 0 1px var(--gold),0 0 0 10px rgba(6,4,42,.5),0 0 0 11px var(--line),0 50px 100px -30px rgba(0,0,0,.9)}
+.book-card iframe{display:block;width:100%;height:760px;min-height:560px;border:0;background:var(--cream);transition:height .25s ease}
 .bform{padding:clamp(24px,4vw,44px);color:var(--ink);display:grid;gap:18px}
 .bform h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;color:var(--navy)}
 .bform .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -208,7 +211,8 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
 .bform .btn{width:100%;padding:17px}
 .bform small{font-size:13px;color:#6a6386;text-align:center}
 .err{color:#b3121f;font-size:13px;min-height:1em;text-align:center}
-@media (max-width:980px){.plist{grid-template-columns:1fr}.book{grid-template-columns:1fr}}
+.book>div:first-child{position:sticky;top:110px}
+@media (max-width:980px){.plist{grid-template-columns:1fr}.book{grid-template-columns:1fr}.book>div:first-child{position:static}}
 @media (max-width:560px){.bform .row{grid-template-columns:1fr}.plist li{grid-template-columns:1fr auto}.tabs button{padding:10px 16px}}
 
 @media (max-width:980px){
@@ -222,12 +226,13 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
   .portrait{width:min(340px,82%);order:-1;margin-top:10px}
   .about{grid-template-columns:1fr}
   .coin-stage{max-width:380px;margin:0 auto;width:100%}
-  .svc-grid{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
   .card{aspect-ratio:4/4.3}
   .band{grid-template-columns:1fr;text-align:center}
   .foot{grid-template-columns:1fr 1fr}
 }
 @media (max-width:560px){
+  .svc-grid{grid-template-columns:1fr}
   .foot{grid-template-columns:1fr}
   .tag{left:-14px;bottom:24px;padding:10px 16px 10px 10px}.tag img{width:38px;height:38px}.tag b{font-size:17px}
   .tag.tag2{left:auto;bottom:auto;right:-12px;top:30px;padding:8px 14px}
@@ -257,15 +262,12 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
   <div class="hero">
     <div>
       <div class="eyebrow reveal"><i></i>Valença do Piauí · PI</div>
-      <h1 class="reveal d1">Realce a sua beleza com a <em>Myrlla Lara</em></h1>
-      <p class="sub reveal d2">Nail design, maquiagem e design de sobrancelhas com acabamento impecável, em um studio pensado para você.</p>
+      <h1 class="reveal d1">Sua beleza, <em>nossa inspiração.</em></h1>
+      <p class="sub reveal d2">No Myrlla Lara Beauty Studio, cada detalhe é pensado para valorizar sua essência com técnicas impecáveis e excelência em cada resultado.</p>
+      <p class="tagline reveal d2">Mais do que beleza, uma experiência feita para você.</p>
       <div class="cta reveal d3">
         <a class="btn btn-gold" href="#agendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Agendar horário</a>
         <a class="btn btn-ghost" href="#valores">Ver valores</a>
-      </div>
-      <div class="trust reveal d3">
-        <div><b data-count="358">0</b><small>trabalhos publicados</small></div>
-        <div><b data-count="2587">0</b><small>seguidores no Instagram</small></div>
       </div>
     </div>
     <div class="portrait reveal d1">
@@ -290,7 +292,7 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
       <h2 class="reveal d1">Beleza com <em>cuidado</em> em cada detalhe</h2>
       <p class="lead reveal d2">O Myrlla Lara Beauty Studio nasceu para cuidar da sua autoestima. Cada atendimento é feito com técnica, delicadeza e atenção ao seu estilo, do nude clássico à nail art mais ousada.</p>
       <ul class="checks reveal d3">
-        <li>Nail designer especializada em alongamento em gel</li>
+        <li>Alongamentos, unhas em gel, manicure e pedicure</li>
         <li>Maquiagem para eventos e ocasiões especiais</li>
         <li>Design de sobrancelha personalizado</li>
       </ul>
@@ -309,9 +311,10 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
       <p class="lead reveal d2">Escolha o seu serviço, confira os valores e agende online.</p>
     </div>
     <div class="svc-grid">
-      <article class="card reveal"><img src="assets/img/n-cosmic.jpg" alt="Unhas azuis com efeito magnético e desenho dourado"><div class="glare"></div><div class="body"><h3>Nail design</h3><p>Alongamento em gel, esmaltação em gel, francesinha, efeito magnético e nail art.</p><a class="more" href="#valores">Ver valores →</a></div></article>
-      <article class="card reveal d1"><img src="assets/img/make-2.jpg" alt="Maquiagem com sombra cobre e pele iluminada"><div class="glare"></div><div class="body"><h3>Maquiagem</h3><p>Make para festas, eventos e ocasiões especiais, valorizando a sua beleza natural.</p><a class="more" href="#valores">Ver valores →</a></div></article>
-      <article class="card reveal d2"><img src="assets/img/brows-4.jpg" alt="Sobrancelhas com design finalizado"><div class="glare"></div><div class="body"><h3>Sobrancelhas</h3><p>Design personalizado que harmoniza o rosto e realça o olhar.</p><a class="more" href="#valores">Ver valores →</a></div></article>
+      <article class="card reveal"><img src="assets/img/n-cosmic.jpg" alt="Unhas azuis com efeito magnético e desenho dourado"><div class="glare"></div><div class="body"><h3>Nail design</h3><p>Alongamentos em gel, acrigel, fiber tips e fibra de vidro, banho em gel, blindagem e esmaltação em gel.</p><a class="more" href="#valores">Ver valores →</a></div></article>
+      <article class="card reveal d1"><img src="assets/img/make-red.jpg" alt="Maquiagem com pele iluminada, olhos marcados e boca nude" style="object-position:50% 30%"><div class="glare"></div><div class="body"><h3>Maquiagem</h3><p>Maquiagem beauty, social e profissional para festas, eventos e ocasiões especiais.</p><a class="more" href="#valores">Ver valores →</a></div></article>
+      <article class="card reveal d2"><img src="assets/img/brows-new.jpg" alt="Design de sobrancelhas finalizado" style="object-position:50% 20%"><div class="glare"></div><div class="body"><h3>Sobrancelhas</h3><p>Design personalizado que harmoniza o rosto e realça o olhar.</p><a class="more" href="#valores">Ver valores →</a></div></article>
+      <article class="card reveal d3"><img src="assets/img/pedicure.jpg" alt="Pedicure com esmaltação nude, francesinha e strass" style="object-position:60% 40%"><div class="glare"></div><div class="body"><h3>Pedicure</h3><p>Pés bem cuidados, com acabamento caprichado, francesinha e detalhes em strass.</p><a class="more" href="#valores">Ver valores →</a></div></article>
     </div>
   </div>
 </section>
@@ -329,7 +332,7 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
     <h2 class="reveal d1">Investimento na <em>sua beleza</em></h2>
     <div class="tabs reveal d2" id="tabs" role="tablist"></div>
     <div class="price-wrap reveal d2"><div class="price-card" id="pcard"><ul class="plist" id="plist"></ul></div></div>
-    <p class="price-note reveal">Valores podem variar conforme o comprimento, o formato e a arte escolhida.</p>
+    <p class="price-note reveal">Ficou com dúvida sobre algum serviço? Chame no WhatsApp.</p>
   </div>
 </section>
 
@@ -338,11 +341,11 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
     <div>
       <div class="kicker reveal">Agendamento</div>
       <h2 class="reveal d1">Agende o seu <em>horário</em></h2>
-      <p class="lead reveal d2">Escolha o serviço, a data e o horário que preferir. Leva menos de um minuto.</p>
+      <p class="lead reveal d2">Escolha os serviços, o dia e um horário livre. A confirmação é na hora.</p>
       <ol class="steps reveal d3">
         <li><div><b>Escolha o serviço</b><span>Unhas, maquiagem ou sobrancelhas.</span></div></li>
         <li><div><b>Selecione data e horário</b><span>Veja os horários e escolha o melhor para você.</span></div></li>
-        <li><div><b>Confirmação</b><span>Você recebe a confirmação do seu horário.</span></div></li>
+        <li><div><b>Pronto, está marcado</b><span>O horário fica reservado para você. Acompanhe em "Meus agendamentos".</span></div></li>
       </ol>
       <a class="btn btn-ghost reveal d3 wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Dúvidas? Fale no WhatsApp</a>
     </div>
@@ -372,8 +375,8 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
       <p>Studio de beleza em Valença do Piauí. Unhas, maquiagem e sobrancelhas.</p>
       <div class="social"><a href="https://www.instagram.com/myrllalarabs/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a><a class="wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></a></div>
     </div>
-    <div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#valores">Valores</a></li><li><a href="#agendar">Agendar</a></li></ul></div>
-    <div><h4>Serviços</h4><ul><li>Nail design</li><li>Alongamento em gel</li><li>Maquiagem</li><li>Sobrancelhas</li></ul></div>
+    <div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#valores">Valores</a></li><li><a href="#agendar">Agendar</a></li><li><a href="agenda/#admin">Área da Myrlla</a></li></ul></div>
+    <div><h4>Serviços</h4><ul><li>Alongamentos</li><li>Unhas em gel</li><li>Manicure e pedicure</li><li>Maquiagem</li><li>Sobrancelhas</li></ul></div>
     <div><h4>Contato</h4><ul><li><a class="wa" href="#" target="_blank" rel="noopener">(89) 99927-0458</a></li><li><a href="https://www.instagram.com/myrllalarabs/" target="_blank" rel="noopener">@myrllalarabs</a></li><li>Valença do Piauí - PI</li></ul></div>
   </div>
   <div class="copy"><span>© <span id="yr"></span> Myrlla Lara Beauty Studio. Todos os direitos reservados.</span><span>Valença do Piauí · PI</span></div>
@@ -383,6 +386,7 @@ footer{background:var(--ink);padding:80px clamp(16px,4vw,40px) 30px}
 <div class="lightbox" id="lb"><button aria-label="Fechar">×</button><img alt=""></div>
 
 <script src="config.js"></script>
+<script src="agenda/config.js"></script>
 <script src="assets/js/three.min.js"></script>
 <script>
 (function(){
@@ -418,26 +422,13 @@ document.querySelectorAll('.card').forEach(c=>{
 });
 
 const photos=[
-      ['assets/img/n-dourado.jpg','Francesinha com foil dourado'],
-      ['assets/img/n-cosmic.jpg','Azul magnético com nail art dourada'],
-      ['assets/img/make-1.jpg','Maquiagem com glitter e delineado azul'],
-      ['assets/img/n-francesinha.jpg','Francesinha nude com corações'],
-      ['assets/img/n-stiletto.jpg','Stiletto vermelho com efeito perolado'],
-      ['assets/img/brows-1.jpg','Design de sobrancelha'],
-      ['assets/img/n-brasil.jpg','Nail art Brasil'],
-      ['assets/img/n-black.jpg','Preto clássico com detalhe em glitter'],
-      ['assets/img/make-3.jpg','Maquiagem esfumada com batom vermelho'],
-      ['assets/img/n-floral.jpg','Vermelho com flores e strass'],
-      ['assets/img/n-chrome.jpg','Stiletto nude com cromado dourado'],
-      ['assets/img/brows-3.jpg','Sobrancelhas naturais e alinhadas'],
-      ['assets/img/n-azul.jpg','Baby boomer azul com glitter'],
-      ['assets/img/n-rubi.jpg','Rubi com sol dourado'],
-      ['assets/img/make-4.jpg','Maquiagem com iluminador e batom vinho'],
-      ['assets/img/n-terracota.jpg','Terracota com cromado e marmorizado'],
-      ['assets/img/n-rose.jpg','Rosé clássico'],
-      ['assets/img/brows-2.jpg','Sobrancelha fio a fio'],
-      ['assets/img/n-swirl.jpg','Nude com glitter e linhas']
-    ];
+ ['assets/img/n-dourado.jpg','Francesinha com foil dourado'],['assets/img/n-cosmic.jpg','Azul magnético com nail art dourada'],['assets/img/make-1.jpg','Maquiagem com glitter e delineado azul'],
+ ['assets/img/n-francesinha.jpg','Francesinha nude com corações'],['assets/img/n-stiletto.jpg','Stiletto vermelho com efeito perolado'],['assets/img/brows-new.jpg','Design de sobrancelhas'],['assets/img/brows-1.jpg','Design de sobrancelha'],
+ ['assets/img/n-brasil.jpg','Nail art Brasil'],['assets/img/n-black.jpg','Preto clássico com detalhe em glitter'],['assets/img/make-red.jpg','Maquiagem com pele iluminada'],['assets/img/make-3.jpg','Maquiagem esfumada com batom vermelho'],
+ ['assets/img/n-floral.jpg','Vermelho com flores e strass'],['assets/img/n-chrome.jpg','Stiletto nude com cromado dourado'],['assets/img/brows-3.jpg','Sobrancelhas naturais e alinhadas'],
+ ['assets/img/n-azul.jpg','Baby boomer azul com glitter'],['assets/img/n-rubi.jpg','Rubi com sol dourado'],['assets/img/make-4.jpg','Maquiagem com iluminador e batom vinho'],
+ ['assets/img/n-terracota.jpg','Terracota com cromado e marmorizado'],['assets/img/n-rose.jpg','Rosé clássico'],['assets/img/pedicure.jpg','Pedicure com francesinha e strass'],['assets/img/brows-2.jpg','Sobrancelha fio a fio'],['assets/img/n-swirl.jpg','Nude com glitter e linhas']
+];
 const ring=document.getElementById('ring'),stage=document.getElementById('stage'),N=photos.length;
 let W,R;function layout(){W=Math.min(240,Math.max(150,innerWidth*.2));R=Math.round((W/2)/Math.tan(Math.PI/N))+40;
   ring.style.setProperty('--w',W+'px');[...ring.children].forEach((f,i)=>f.style.transform=`rotateY(${i*360/N}deg) translateZ(${R}px)`);}
@@ -459,18 +450,36 @@ addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')})
 const CFG=window.SITE_CONFIG||{servicos:[]};
 const waNum=CFG.whatsapp||'5589999270458';
 const tabs=document.getElementById('tabs'),plist=document.getElementById('plist');
-function renderCat(i){[...tabs.children].forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});
-  plist.innerHTML=CFG.servicos[i].itens.map(s=>`<li><div><h3>${s.nome}</h3><p>${s.desc||''}${s.duracao?` <span class="dur">${s.duracao}</span>`:''}</p></div><div style="display:grid;gap:6px;justify-items:end"><span class="pr${s.preco.length>10?' long':''}">${s.preco}</span><a href="#agendar" data-serv="${s.nome}">Agendar →</a></div></li>`).join('');}
-CFG.servicos.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.role='tab';b.textContent=c.categoria;b.onclick=()=>renderCat(i);tabs.appendChild(b)});
-if(CFG.servicos.length)renderCat(0);
+let cur=0;
+function renderTabs(){tabs.innerHTML='';CFG.servicos.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.role='tab';b.textContent=c.categoria;b.onclick=()=>renderCat(i);tabs.appendChild(b)});if(CFG.servicos.length)renderCat(Math.min(cur,CFG.servicos.length-1));}
+function renderCat(i){cur=i;[...tabs.children].forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});
+  plist.innerHTML=CFG.servicos[i].itens.map(s=>`<li><div><h3>${s.nome}</h3>${(s.desc||s.duracao)?`<p>${s.desc||''}${s.duracao?` <span class="dur">${s.duracao}</span>`:''}</p>`:''}</div><div style="display:grid;gap:6px;justify-items:end"><span class="pr${s.preco.length>10?' long':''}">${s.preco}</span><a href="#agendar" data-serv="${s.nome.replace(/"/g,'&quot;')}">Agendar →</a></div></li>`).join('');}
+renderTabs();
+/* serviços e preços ao vivo, do Painel da Myrlla (Supabase) */
+(async()=>{const A=window.MYRLLA_CONFIG||{};if(!A.SUPABASE_URL||!A.SUPABASE_ANON_KEY)return;
+  try{const r=await fetch(A.SUPABASE_URL.replace(/\/$/,'')+'/rest/v1/settings?id=eq.1&select=data',{headers:{apikey:A.SUPABASE_ANON_KEY,Authorization:'Bearer '+A.SUPABASE_ANON_KEY}});
+    if(!r.ok)return;const j=await r.json();const sv=j&&j[0]&&j[0].data&&j[0].data.services;if(!Array.isArray(sv)||!sv.length)return;
+    const brl=v=>(+v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}).replace(',00','');
+    const dur=m=>{m=+m||0;const h=Math.floor(m/60),r=m%60;return (h?h+'h':'')+(r?(h?String(r).padStart(2,'0'):r+'min'):'')};
+    const cats=[];sv.filter(s=>s.on!==false).forEach(s=>{const c=String(s.cat||'Outros');let g=cats.find(x=>x.categoria===c);if(!g){g={categoria:c,itens:[]};cats.push(g)}g.itens.push({nome:s.name,desc:'',preco:brl(s.price),duracao:dur(s.min)})});
+    if(cats.length){CFG.servicos=cats;cur=0;renderTabs();}
+  }catch(e){}})();
 const pcard=document.getElementById('pcard');
 pcard.addEventListener('pointermove',e=>{if(innerWidth<980)return;const r=pcard.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;pcard.style.transform=`rotateY(${(x-.5)*4}deg) rotateX(${(.5-y)*4}deg)`;pcard.style.setProperty('--gx',x*100+'%');pcard.style.setProperty('--gy',y*100+'%')});
 pcard.addEventListener('pointerleave',()=>pcard.style.transform='');
 
 const bookcard=document.getElementById('bookcard');
 if(CFG.bookingUrl){
-  let u=CFG.bookingUrl.trim();const m=u.match(/src=["']([^"']+)/);if(m)u=m[1];/* aceita o link ou o código <iframe> completo do Google */if(/calendar\.google\.com/.test(u)&&!/gv=true/.test(u))u+=(u.includes('?')?'&':'?')+'gv=true';if(/calendly\.com/.test(u))u+=(u.includes('?')?'&':'?')+'hide_gdpr_banner=1&background_color=f7f1e6&primary_color=130b60';
-  bookcard.innerHTML=`<iframe src="${u}" title="Agenda online — Myrlla Lara Beauty Studio" loading="lazy"></iframe>`;
+  let u=CFG.bookingUrl.trim();const m=u.match(/src=["']([^"']+)/);if(m)u=m[1];
+  if(/calendar\.google\.com/.test(u)&&!/gv=true/.test(u))u+=(u.includes('?')?'&':'?')+'gv=true';
+  if(/calendly\.com/.test(u))u+=(u.includes('?')?'&':'?')+'hide_gdpr_banner=1&background_color=f7f1e6&primary_color=130b60';
+  bookcard.innerHTML=`<iframe src="${u}" title="Agenda online — Myrlla Lara Beauty Studio"></iframe>`;
+  const fr=bookcard.querySelector('iframe');
+  const ORIG=location.origin==='null'?'*':location.origin;
+  window.addEventListener('message',e=>{if(e.source!==fr.contentWindow)return;const d=e.data||{};
+    if(d.type==='myrlla-agenda-height'&&d.h>200)fr.style.height=Math.ceil(d.h)+'px';
+    if(d.type==='myrlla-agenda-top'){const t=bookcard.getBoundingClientRect().top;if(t<0||t>innerHeight*.6)bookcard.scrollIntoView({behavior:'smooth',block:'start'});}});
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-serv]');if(!a)return;e.preventDefault();if(fr.contentWindow)fr.contentWindow.postMessage({type:'myrlla-agenda-select',name:a.dataset.serv},ORIG);bookcard.scrollIntoView({behavior:'smooth',block:'start'})});
 }else{
   const fServ=document.getElementById('fServ'),fData=document.getElementById('fData'),fPer=document.getElementById('fPer'),slots=document.getElementById('slots'),fPreco=document.getElementById('fPreco'),err=document.getElementById('ferr');
   fServ.innerHTML='<option value="">Selecione o serviço</option>'+CFG.servicos.map(c=>`<optgroup label="${c.categoria}">${c.itens.map(s=>`<option value="${s.nome}" data-preco="${s.preco}">${s.nome}</option>`).join('')}</optgroup>`).join('');
